@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Treats - Bakery</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+ 
+
+</head>
+
+
+<body class="bg-[#faf4eb] text-gray-900">
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="bg-[#111820] text-white sticky top-0 z-50 shadow-lg">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-10">
+
+            <div class="h-[70px] flex items-center justify-between">
+
+                <!-- Logo -->
+
+                <div class="flex items-center gap-3">
+
+                    <div
+                        class="w-10 h-10 rounded-full bg-[#f2d0a4] flex items-center justify-center text-[#111820] text-xl">
+                        👨‍🍳
+                    </div>
+
+                    <h1 class="heading text-xl sm:text-2xl font-bold text-[#f2d0a4]">
+                        Sweet Treats
+                    </h1>
+
+                </div>
+
+
+                <!-- Desktop Menu -->
+
+                <div class="  md:flex items-center gap-8 font-semibold">
+
+                    <a href="#"
+                        class="text-[#e55b3d] border-b-2 border-[#e55b3d] pb-2">
+                        Home
+                    </a>
+
+                    <a href="#products"
+                        class="hover:text-red-500 transition">
+                        Shop
+                    </a>
+
+                    <a href="#products"
+                        class="hover:text-red-500  transition">
+                        Categories
+                    </a>
+
+                    <a href="#about"
+                        class="hover:text-red-500  transition">
+                        About Us
+                    </a>
+
+                    <a href="#contact"
+                        class="hover:text-red-500  transition">
+                        Contact
+                    </a>
+
+                </div>
+
+
+                <!-- Right Icons -->
+
+                <div class="flex items-center gap-5">
+
+               
+
+                    <div class="relative cursor-pointer">
+
+                        <i class="fa-solid fa-cart-shopping text-xl"></i>
+
+                        <span
+                            class="absolute -top-3 -right-3 w-5 h-5 rounded-full bg-black-500 text-white text-xs flex items-center justify-center">
+                           500
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="max-w-7xl mx-auto px-5 lg:px-10 py-10 lg:py-12">
+
+        <div class="grid lg:grid-cols-[250px_1fr] gap-8 items-center">
+
+
+            <!-- Logo Circle -->
+
+            <div class="hidden lg:flex justify-center">
+
+                <div
+                    class="w-[230px] h-[230px] rounded-full bg-black  flex items-center justify-center shadow-xl">
+
+                    <div class="text-7xl">
+                        🐦
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Hero Banner -->
+
+            <div
+                class="relative min-h-[420px] rounded-xl overflow-hidden shadow-xl bg-black flex items-center">
+
+                <!-- Background image -->
+
+                <img
+                    src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1400&q=90"
+                    class="absolute inset-0 w-full h-full object-cover"
+                    alt="Bakery">
+
+                <!-- Dark Overlay -->
+
+                <div class="absolute inset-0 bg-black/55"></div>
+
+
+                <!-- Hero Content -->
+
+                <div class="relative z-10 px-7 sm:px-12 lg:px-14 max-w-xl text-white">
+
+                    <p class="uppercase tracking-[3px] text-[#e7b98c] text-sm font-semibold mb-4">
+                        Premium Bakery
+                    </p>
+
+                    <h2
+                        class="heading text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                        Sweet Treats,
+                        <br>
+                        Perfect Taste
+                    </h2>
+
+                    <p class="mt-5 text-lg text-gray-200">
+                        Freshly Baked, Every Day
+                    </p>
+
+
+                    <div class="mt-7 flex flex-wrap items-center gap-5">
+
+                        <button
+                            class="bg-[#e55b3d] hover:bg-[#c9472d] transition px-7 py-3 rounded-md font-semibold">
+
+                            Shop Now
+                            <i class="fa-solid fa-angle-right ml-2"></i>
+
+                        </button>
+
+                        <span class="text-sm font-medium">
+                            Free Delivery
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PRODUCTS TITLE ================= -->
+
+    <section id="products" class="max-w-6xl mx-auto px-5 pb-20">
+
+        <div class="text-center mb-10">
+
+            <h2 class="heading text-3xl sm:text-4xl font-bold text-[#17212b]">
+                Top Products
+            </h2>
+
+            <div class="w-12 h-[3px] bg-[#e55b3d] mx-auto mt-4"></div>
+
+        </div>
+
+
+
+        <!-- ================= PRODUCT GRID ================= -->
+
+        <div
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 m-200px">
+
+
+            <!-- CARD 1 -->
+
+            <div
+                class="group bg-[#111820] rounded-xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+
+                <div class="h-52 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=700&q=85"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                        alt="Bread">
+
+                </div>
+
+                <div class="p-5 text-white">
+
+                    <h3 class="heading text-xl font-bold">
+                        Bread
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        Freshly baked soft bread
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <span class="text-xl font-bold">
+                            ৳120
+                        </span>
+
+                        <button
+                            class="w-11 h-11 bg-[#e55b3d] hover:bg-[#c9472d] rounded-lg transition">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 2 -->
+
+            <div
+                class="group bg-[#111820] rounded-xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+
+                <div class="h-52 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=85"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                        alt="Jam Bun">
+
+                </div>
+
+                <div class="p-5 text-white">
+
+                    <h3 class="heading text-xl font-bold">
+                        Jam Bun
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        Soft bun with sweet jam
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <span class="text-xl font-bold">
+                            ৳80
+                        </span>
+
+                        <button
+                            class="w-11 h-11 bg-[#e55b3d] hover:bg-[#c9472d] rounded-lg transition">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 3 -->
+
+            <div
+                class="group bg-[#111820] rounded-xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+
+                <div class="h-52 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                        alt="Baguette">
+
+                </div>
+
+                <div class="p-5 text-white">
+
+                    <h3 class="heading text-xl font-bold">
+                        Baguette
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        Crispy and crunchy baguette
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <span class="text-xl font-bold">
+                            ৳150
+                        </span>
+
+                        <button
+                            class="w-11 h-11 bg-[#e55b3d] hover:bg-[#c9472d] rounded-lg transition">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 4 -->
+
+            <div
+                class="group bg-[#111820] rounded-xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+
+                <div class="h-52 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                        alt="Croissant">
+
+                </div>
+
+                <div class="p-5 text-white">
+
+                    <h3 class="heading text-xl font-bold">
+                        Croissant
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        Buttery and flaky croissant
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <span class="text-xl font-bold">
+                            ৳100
+                        </span>
+
+                        <button
+                            class="w-11 h-11 bg-[#e55b3d] hover:bg-[#c9472d] rounded-lg transition">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 5 -->
+
+            <div
+                class="group bg-[#111820] rounded-xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+
+                <div class="h-52 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                        alt="Chocolate Cookie">
+
+                </div>
+
+                <div class="p-5 text-white">
+
+                    <h3 class="heading text-xl font-bold">
+                        Chocolate Cookie
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        Crispy cookie with chocolate
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <span class="text-xl font-bold">
+                            ৳60
+                        </span>
+
+                        <button
+                            class="w-11 h-11 bg-[#e55b3d] hover:bg-[#c9472d] rounded-lg transition">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 6 -->
+
+            <div
+                class="group bg-[#111820] rounded-xl overflow-hidden shadow-lg hover:-translate-y-2 transition duration-300">
+
+                <div class="h-52 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=85"
+                        class="w-full h-full object-cover group-hover:scale-110 transition duration-500"
+                        alt="Cinnamon Roll">
+
+                </div>
+
+                <div class="p-5 text-white">
+
+                    <h3 class="heading text-xl font-bold">
+                        Cinnamon Roll
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mt-2">
+                        Soft roll with cinnamon
+                    </p>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <span class="text-xl font-bold">
+                            ৳90
+                        </span>
+
+                        <button
+                            class="w-11 h-11 bg-[#e55b3d] hover:bg-[#c9472d] rounded-lg transition">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="bg- bg-black text-white py-16 border rounded-2xl w-50 mx-[70px]  my-[70px]    ">
+
+        <div class="max-w-6xl mx-auto px-5 text-center">
+
+            <h2 class="heading text-3xl font-bold">
+                About Sweet Treats
+            </h2>
+
+            <p class="max-w-2xl mx-auto mt-5 text-gray-400 leading-7">
+                We believe every day deserves something sweet.
+                Our bakery prepares fresh and delicious treats
+                using quality ingredients and traditional recipes.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact"
+        class="bg-[#0b1117] text-gray-400 py-7">
+
+        <div class="text-center">
+   <div class="w-full flex justify-center items-center px-4 py-16">
+
+    <form 
+        action="https://formsubmit.co/orpat214@gmail.com" 
+        method="POST"
+        class="w-full max-w-2xl bg-white/10 backdrop-blur-lg p-8 md:p-10 rounded-2xl shadow-2xl border border-white/20"
+    >
+
+        <h2 class="text-3xl font-bold text-white text-center mb-8">
+            Contact Me
+        </h2>
+
+        <!-- Name -->
+        <input 
+            type="text" 
+            name="name" 
+            placeholder="Name" 
+            required
+            class="w-full mb-5 px-5 py-4 rounded-xl bg-white/10 border border-gray-400/40 text-white placeholder-gray-300 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/30 transition"
+        >
+
+        <!-- Email -->
+        <input 
+            type="email" 
+            name="email" 
+            placeholder="Email" 
+            required
+            class="w-full mb-5 px-5 py-4 rounded-xl bg-white/10 border border-gray-400/40 text-white placeholder-gray-300 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/30 transition"
+        >
+
+        <!-- Number -->
+        <input 
+            type="number" 
+            name="na" 
+            placeholder="Phone Number" 
+            required
+            class="w-full mb-5 px-5 py-4 rounded-xl bg-white/10 border border-gray-400/40 text-white placeholder-gray-300 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/30 transition"
+        >
+
+        <!-- Subject -->
+        <input 
+            type="text" 
+            name="subject" 
+            placeholder="Subject" 
+            required
+            class="w-full mb-5 px-5 py-4 rounded-xl bg-white/10 border border-gray-400/40 text-white placeholder-gray-300 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/30 transition"
+        >
+
+        <!-- Message -->
+        <textarea 
+            name="message" 
+            placeholder="Write Your Message" 
+            required
+            rows="6"
+            class="w-full mb-6 px-5 py-4 rounded-xl bg-white/10 border border-gray-400/40 text-white placeholder-gray-300 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/30 transition resize-none"
+        ></textarea>
+
+        <!-- Hidden -->
+        <input type="hidden" name="_captcha" value="false">
+
+        <input 
+            type="hidden" 
+            name="_subject" 
+            value="New Message From My Portfolio"
+        >
+
+        <!-- Button -->
+        <button 
+            type="submit"
+            class="w-full py-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-lg transition duration-300 hover:scale-[1.02] shadow-lg shadow-blue-500/20"
+        >
+            Send Message
+        </button>
+
+    </form>
+
+</div>
+            <p class="text-lg">
+                © 2026
+                <span class="text-[#f2d0a4] font-semibold">
+                    Sweet Treats
+                </span>
+                . All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
